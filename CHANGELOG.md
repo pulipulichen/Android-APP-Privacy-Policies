@@ -1,6 +1,9 @@
 # Changelog
 
 ## Latest Week
+- [2026.10.26（第四週）](changelog/CHANGELOG-2026.10.26.md)
+
+## Previous Weeks
 - [2026.10.12（第二週）](changelog/CHANGELOG-2026.10.12.md)
 
 ## Update policy
