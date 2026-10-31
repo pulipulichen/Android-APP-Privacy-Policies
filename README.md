@@ -9,6 +9,18 @@ Central repository for storing and maintaining privacy policies for my Android a
 - **Image Quick Cutout** (`info.pulipuli.android.image_quick_cutout_editor`) — [Privacy Policy](info.pulipuli.android.image_quick_cutout_editor/privacy-policy.md)
 - **General policy** — [Shared Android policy](general/privacy-policy.md)
 
+## Google OAuth — Web Dashboard (WDB 20240106-1707)
+
+- **Web Dashboard / Bill Records (Google Apps Script)** — [Homepage](web-dashboard/index.html) · [Privacy policy](web-dashboard/privacy-policy.html) · [Terms of service](web-dashboard/terms-of-service.html) · [Privacy source](web-dashboard/privacy-policy.md)
+
+Public GitHub Pages URLs (verify before submitting to Google OAuth):
+
+- Homepage: https://pulipulichen.github.io/Android-APP-Privacy-Policies/web-dashboard/
+- Privacy: https://pulipulichen.github.io/Android-APP-Privacy-Policies/web-dashboard/privacy-policy.html
+- Terms: https://pulipulichen.github.io/Android-APP-Privacy-Policies/web-dashboard/terms-of-service.html
+
+**Important:** This site currently documents the known Bill Records–ErisStar–AppSheet workflow of the Web Dashboard OAuth project. Before OAuth verification, audit the complete Apps Script library and all other workflows using the same OAuth project, validate the precise Drive/Sheets scopes and data handling, and verify that the chosen website domain meets Google's domain-ownership requirements. A GitHub Pages `github.io` URL may not satisfy verification for an external production app; use a custom domain you control if required. Updating this site does not change OAuth publishing status.
+
 ## Publishing PDF Protector policy to Google Play
 
 A public, app-specific, browser-readable policy is required by Google Play. The repository includes a self-contained HTML page (no external scripts or tracking) intended for GitHub Pages:
