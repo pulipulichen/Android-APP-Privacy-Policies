@@ -7,7 +7,7 @@ Central repository for storing and maintaining privacy policies for my Android a
 - **PDF Protector** (`info.pulipuli.android.pdfprotector`) — [Privacy Policy (English / 繁體中文)](info.pulipuli.android.pdfprotector/privacy-policy.md) · [HTML version](info.pulipuli.android.pdfprotector/index.html)
 - **Share to Clip** (`info.pulipuli.android.share_to_clip`) — [Privacy Policy](info.pulipuli.android.share_to_clip/privacy-policy.md)
 - **Image Quick Cutout** (`info.pulipuli.android.image_quick_cutout_editor`) — [Privacy Policy](info.pulipuli.android.image_quick_cutout_editor/privacy-policy.md)
-- **Website Shortcut** (`info.pulipuli.app.websiteshortcut`) — [Privacy Policy (English / 繁體中文)](info.pulipuli.app.websiteshortcut/privacy-policy.md) · [HTML version](info.pulipuli.app.websiteshortcut/index.html)
+- **Website Shortcut** (`info.pulipuli.app.websiteshortcut`) — [Current public policy](https://pages.pulipuli.info/info.pulipuli.app.websiteshortcut/) · [Canonical HTML source](https://github.com/pulipulichen/Android-Website-Shortcut/blob/main/google_play/privacy-policy.html) · [Legacy URL redirect](info.pulipuli.app.websiteshortcut/index.html)
 - **General policy** — [Shared Android policy](general/privacy-policy.md)
 
 ## Google OAuth — Web Dashboard (WDB 20240106-1707)
@@ -36,13 +36,15 @@ https://github.com/pulipulichen/Android-APP-Privacy-Policies/blob/main/info.puli
 
 Make sure the policy URL used in **Play Console → App content → Privacy policy** is accessible without login, and add the same link inside the Android app. Keep the Markdown and HTML versions synchronized with changes to app data handling. The official Google Play policy requirements are at https://support.google.com/googleplay/android-developer/answer/10144311 .
 
-## Publishing Website Shortcut policy to Google Play
+## Website Shortcut policy location
 
-The public GitHub Pages URL is intended to be:
+The Website Shortcut policy is now maintained in the Android app repository and published from the package-name folder on the custom Pages site.
 
-`https://pulipulichen.github.io/Android-APP-Privacy-Policies/info.pulipuli.app.websiteshortcut/`
+- **Canonical source:** [`google_play/privacy-policy.html`](https://github.com/pulipulichen/Android-Website-Shortcut/blob/main/google_play/privacy-policy.html)
+- **Public policy URL:** https://pages.pulipuli.info/info.pulipuli.app.websiteshortcut/
+- **Published mirror:** [`pages.pulipuli.info/info.pulipuli.app.websiteshortcut/index.html`](https://github.com/pulipulichen/pages.pulipuli.info/blob/main/info.pulipuli.app.websiteshortcut/index.html)
 
-The policy source is [`info.pulipuli.app.websiteshortcut/privacy-policy.md`](info.pulipuli.app.websiteshortcut/privacy-policy.md), and the standalone HTML page is [`info.pulipuli.app.websiteshortcut/index.html`](info.pulipuli.app.websiteshortcut/index.html). Before submitting the URL to Google Play, enable GitHub Pages for this repository using `main` and the repository root, then confirm the page loads publicly without sign-in. The app's Google Play metadata and About page use the same URL. Keep the Markdown and HTML versions synchronized with changes to app behavior.
+The former policy file in this repository is retained only as a legacy redirect. When the policy changes, update the canonical HTML in the app repository first and copy that exact file to the Pages repository. Do not submit this repository's old GitHub Pages URL to Google Play.
 
 ## Maintenance
 
