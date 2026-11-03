@@ -7,6 +7,7 @@ Central repository for storing and maintaining privacy policies for my Android a
 - **PDF Protector** (`info.pulipuli.android.pdfprotector`) — [Privacy Policy (English / 繁體中文)](info.pulipuli.android.pdfprotector/privacy-policy.md) · [HTML version](info.pulipuli.android.pdfprotector/index.html)
 - **Share to Clip** (`info.pulipuli.android.share_to_clip`) — [Privacy Policy](info.pulipuli.android.share_to_clip/privacy-policy.md)
 - **Image Quick Cutout** (`info.pulipuli.android.image_quick_cutout_editor`) — [Privacy Policy](info.pulipuli.android.image_quick_cutout_editor/privacy-policy.md)
+- **Website Shortcut** (`info.pulipuli.app.websiteshortcut`) — [Privacy Policy (English / 繁體中文)](info.pulipuli.app.websiteshortcut/privacy-policy.md) · [HTML version](info.pulipuli.app.websiteshortcut/index.html)
 - **General policy** — [Shared Android policy](general/privacy-policy.md)
 
 ## Google OAuth — Web Dashboard (WDB 20240106-1707)
@@ -34,6 +35,14 @@ The public GitHub-rendered Markdown source is available at:
 https://github.com/pulipulichen/Android-APP-Privacy-Policies/blob/main/info.pulipuli.android.pdfprotector/privacy-policy.md
 
 Make sure the policy URL used in **Play Console → App content → Privacy policy** is accessible without login, and add the same link inside the Android app. Keep the Markdown and HTML versions synchronized with changes to app data handling. The official Google Play policy requirements are at https://support.google.com/googleplay/android-developer/answer/10144311 .
+
+## Publishing Website Shortcut policy to Google Play
+
+The public GitHub Pages URL is intended to be:
+
+`https://pulipulichen.github.io/Android-APP-Privacy-Policies/info.pulipuli.app.websiteshortcut/`
+
+The policy source is [`info.pulipuli.app.websiteshortcut/privacy-policy.md`](info.pulipuli.app.websiteshortcut/privacy-policy.md), and the standalone HTML page is [`info.pulipuli.app.websiteshortcut/index.html`](info.pulipuli.app.websiteshortcut/index.html). Before submitting the URL to Google Play, enable GitHub Pages for this repository using `main` and the repository root, then confirm the page loads publicly without sign-in. The app's Google Play metadata and About page use the same URL. Keep the Markdown and HTML versions synchronized with changes to app behavior.
 
 ## Maintenance
 
