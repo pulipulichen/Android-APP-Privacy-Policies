@@ -8,6 +8,7 @@ Central repository for storing and maintaining privacy policies for my Android a
 - **Share to Clip** (`info.pulipuli.android.share_to_clip`) — [Privacy Policy](info.pulipuli.android.share_to_clip/privacy-policy.md)
 - **Image Quick Cutout** (`info.pulipuli.android.image_quick_cutout_editor`) — [Privacy Policy](info.pulipuli.android.image_quick_cutout_editor/privacy-policy.md)
 - **Website Shortcut** (`info.pulipuli.app.websiteshortcut`) — [Current public policy](https://pages.pulipuli.info/info.pulipuli.app.websiteshortcut/) · [Canonical HTML source](https://github.com/pulipulichen/Android-Website-Shortcut/blob/main/google_play/privacy-policy.html) · [Legacy URL redirect](info.pulipuli.app.websiteshortcut/index.html)
+- **Hotspot Launcher** (`info.pulipuli.app.hotspotlauncher`) — [Privacy Policy](info.pulipuli.app.hotspotlauncher/privacy-policy.md) · [HTML version](info.pulipuli.app.hotspotlauncher/index.html)
 - **General policy** — [Shared Android policy](general/privacy-policy.md)
 
 ## Google OAuth — Web Dashboard (WDB 20240106-1707)
