@@ -9,6 +9,7 @@ Central repository for storing and maintaining privacy policies for my Android a
 - **Image Quick Cutout** (`info.pulipuli.android.image_quick_cutout_editor`) — [Privacy Policy](info.pulipuli.android.image_quick_cutout_editor/privacy-policy.md)
 - **Website Shortcut** (`info.pulipuli.app.websiteshortcut`) — [Current public policy](https://pages.pulipuli.info/info.pulipuli.app.websiteshortcut/) · [Canonical HTML source](https://github.com/pulipulichen/Android-Website-Shortcut/blob/main/google_play/privacy-policy.html) · [Legacy URL redirect](info.pulipuli.app.websiteshortcut/index.html)
 - **Hotspot Launcher** (`info.pulipuli.app.hotspotlauncher`) — [Privacy Policy](info.pulipuli.app.hotspotlauncher/privacy-policy.md) · [HTML version](info.pulipuli.app.hotspotlauncher/index.html)
+- **Voice Assistant Launcher** (`info.pulipuli.android.voiceassistantlauncher`) — [Privacy policy](https://pages.pulipuli.info/info.pulipuli.android.voiceassistantlauncher/) · [Terms of Service (English / 正體中文)](info.pulipuli.android.voiceassistantlauncher/terms/index.html) · [Terms Markdown](info.pulipuli.android.voiceassistantlauncher/terms-of-service.md)
 - **ChatGPT Voice Launcher** (`tw.ericstar.chatgptvoicelauncher`) — [Public privacy policy (English / 繁體中文)](https://pulipulichen.github.io/Android-APP-Privacy-Policies/tw.ericstar.chatgptvoicelauncher/index.html) · [Markdown source](tw.ericstar.chatgptvoicelauncher/privacy-policy.md) · [HTML source](tw.ericstar.chatgptvoicelauncher/index.html)
 - **General policy** — [Shared Android policy](general/privacy-policy.md)
 
@@ -51,3 +52,7 @@ The former policy file in this repository is retained only as a legacy redirect.
 ## Maintenance
 
 Update the effective date whenever data-handling practices materially change. Follow the repository's weekly changelog rule.
+
+## Voice Assistant Launcher terms
+
+The bilingual terms source is [info.pulipuli.android.voiceassistantlauncher/terms-of-service.md](info.pulipuli.android.voiceassistantlauncher/terms-of-service.md), with a self-contained [HTML page](info.pulipuli.android.voiceassistantlauncher/terms/index.html). Publish the HTML to [https://pages.pulipuli.info/info.pulipuli.android.voiceassistantlauncher/terms/](https://pages.pulipuli.info/info.pulipuli.android.voiceassistantlauncher/terms/) by copying it to the same package folder under `terms/index.html` in [pages.pulipuli.info](https://github.com/pulipulichen/pages.pulipuli.info). The app's privacy policy is maintained in the Android app repository. Verify the public terms URL before entering it in Play Console.
